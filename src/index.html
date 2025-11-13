@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/output.css">
+    <title>Personalizacion</title>
+</head>
+
+<body class="h-screen">
+    <main class="h-full grid max-w-screen-xl mx-auto md:grid-cols-[2fr_3fr] lg:grid-cols-2">
+        <!-- Div de la imagen (visible solo en md y lg) -->
+        <div class="p-10 hidden md:block relative min-h-[400px]">
+            <img src="./assets/YGjapon.png" alt="Imagen decorativa" class="absolute inset-0 w-full h-full object-cover">
+            <div class="relative z-10 h-full flex items-center justify-center">
+            </div>
+        </div>
+
+        <section>
+            <form action="" class="w-[90%] h-full max-w-md mx-auto py-16 px-6 flex flex-col gap-4 justify-center">
+                <article class="space-y-4 mb-8">
+                    <h2 class="text-3xl font-medium">Crea una cuenta</h2>
+                    <p class="font-extralight">Crea una cuenta gratis</p>
+                </article>
+
+                <div class="grid">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" class="inputs">
+                </div>
+                <div class="grid">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="inputs">
+                </div>
+                <div class="grid">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" class="inputs">
+                </div>
+
+                <article class="grid gap-6 mt-8">
+                    <a href="#"
+                        class="bg-black border text-white p-4 rounded-3xl text-center hover:bg-white hover:text-black hover:border-black transition-colors">Crea
+                        una cuenta</a>
+                    <a href="#"
+                        class="bg-white border text-black p-4 rounded-3xl text-center hover:text-white hover:bg-black hover:border-white transition-colors">
+                        Inicia sesion con Google
+                    </a>
+                </article>
+
+                <p class="mt-5 text-center">No tienes cuenta? <a href="#"
+                        class="text-blue-900 text-lg inline-block ml-2">Registrate</a></p>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
